@@ -5,4 +5,4 @@ metadata:
   namespace: treino
 data:
   index.html: |
-    <h1>Meu primeiro site no Kubernetes</h1>
+    <h1>Meu primeiro site no Kubernetes teste de edição</h1>
