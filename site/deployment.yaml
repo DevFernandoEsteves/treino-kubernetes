@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:9.99-alpine # imagem e versão
+          image: nginx:1.27-alpine # imagem e versão
           ports:
             - containerPort: 80
           readinessProbe:
