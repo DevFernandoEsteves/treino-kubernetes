@@ -4,7 +4,7 @@ metadata:
   name: site
   namespace: treino
 spec:
-  replicas: 2 # quantidade de pods
+  replicas: 3 # quantidade de pods
   selector:
     matchLabels:
       app: site
